@@ -1,0 +1,14 @@
+version: 3.0.2
+apkFileName: 痒痒鼠.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 21
+  targetSdkVersion: 28
+versionInfo:
+  versionCode: 839
+  versionName: 0.8.39
+resourcesInfo:
+  packageId: 127
+  packageName: com.nx.nxprojit

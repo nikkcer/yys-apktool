@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+        <View android:background="#333333" android:layout_width="match_parent" android:layout_height="1.0dp" android:alpha="0.0" />
+        <LinearLayout android:orientation="vertical" android:id="@id/linear_root_jurisdiction" android:background="@drawable/linear_corn_bg" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:background="@drawable/linear_corntext_bg" android:layout_width="match_parent" android:layout_height="@dimen/msg_box_title_hei">
+                <TextView android:textSize="@dimen/dimen_16" android:textStyle="bold" android:textColor="#ffffff" android:gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_weight="1.0">
+                <TextView android:textColor="@color/textcolor" android:id="@id/dialog_text" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:text="" android:lineSpacingExtra="6.0sp" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <Button android:textColor="@color/white" android:id="@id/cancel" android:background="@drawable/draw_button_rect_yellow" android:layout_width="match_parent" android:layout_height="38.0dp" android:layout_margin="10.0dp" android:text="@string/cancel" android:layout_weight="1.0" />
+                <Button android:textColor="@color/white" android:id="@id/confirm" android:background="@drawable/draw_button_rect" android:layout_width="match_parent" android:layout_height="38.0dp" android:layout_margin="10.0dp" android:text="@string/confirm" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

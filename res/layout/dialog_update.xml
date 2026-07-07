@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/updateDialog" android:layout_width="300.0dp" android:layout_height="wrap_content" android:elevation="8.0dp" app:cardBackgroundColor="@color/white" app:cardCornerRadius="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="发现新版本" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/tvVersion" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="v2.0.0" />
+        <View android:background="@color/gray_light" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="12.0dp" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/gray_dark" android:id="@id/tvUpdateContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="1. 优化用户体验\n2. 修复已知问题" />
+        <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="6.0dp" android:layout_marginTop="16.0dp" android:max="100" android:progress="0" android:indeterminate="false" android:progressDrawable="@drawable/progress_horizontal" style="?android:progressBarStyleHorizontal" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/colorPrimary" android:gravity="center" android:id="@id/tvProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="0%" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/llButtons" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <Button android:textColor="@color/gray_dark" android:id="@id/btnCancel" android:background="@drawable/btn_cancel_bg" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="取消" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" />
+            <Button android:textColor="@color/white" android:id="@id/btnConfirm" android:background="@drawable/btn_confirm_bg" android:layout_width="0.0dp" android:layout_height="40.0dp" android:text="立即更新" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

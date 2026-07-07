@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/aiworkLog" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/logger_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="5.0dp" android:layout_marginBottom="20.0dp" android:alpha="0.8">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/titlebar" android:background="@drawable/logger_bg" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="36.0dp">
+            <TextView android:textColor="@color/logtitle_textcolor" android:ellipsize="end" android:id="@id/title" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="" android:singleLine="true" android:layout_weight="1.0" />
+            <ImageView android:id="@id/close" android:padding="5.0dp" android:clickable="true" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/icon_window_close" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ScrollView android:id="@id/logScroll" android:paddingLeft="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:id="@id/logTextView" android:layout_width="match_parent" android:layout_height="match_parent" android:text="" />
+            </ScrollView>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

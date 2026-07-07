@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/logmain_bgcolor" />
+    <stroke android:width="0.00999999dp" android:color="@color/logmain_bgcolor" />
+    <corners android:radius="1.0dp" />
+</shape>

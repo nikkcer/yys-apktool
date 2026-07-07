@@ -1,0 +1,40 @@
+.class public interface abstract LILil/iI丨LLL1/IL1Iii/LlIl丨;
+.super Ljava/lang/Object;
+.source "IPluginProxy.java"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LILil/iI丨LLL1/IL1Iii/LlIl丨$IL1Iii;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract I11li1(LILil/iI丨LLL1/IL1Iii/L11丨;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract sendCmd(IIILjava/lang/String;)Ljava/lang/String;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract sendLog(ILjava/lang/String;Ljava/lang/String;JZ)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method

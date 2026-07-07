@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layoutDisplay" android:background="@mipmap/ui_shade_pg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:aapt="http://schemas.android.com/aapt">
+    <TextView android:textSize="16.0sp" android:textColor="@color/ui_show_primary_text_color" android:gravity="center" android:id="@id/title" android:padding="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Title" />
+    <ScrollView android:id="@id/scrollView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_user" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/control_bar" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:paddingLeft="20.0dp" android:paddingTop="10.0dp" android:paddingRight="20.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:textSize="14.0sp" android:textColor="@color/ui_show_primary_text_color" android:id="@id/exit" android:background="@drawable/bg_exit_button" android:layout_width="wrap_content" android:layout_height="38.0dp" android:layout_marginRight="-1.0dp" android:text="@string/ui_show_negative_button_label" android:layout_weight="1.0" />
+            <Button android:textSize="14.0sp" android:textColor="@color/ui_show_primary_text_color" android:id="@id/next" android:background="@drawable/bg_continue_button" android:layout_width="wrap_content" android:layout_height="38.0dp" android:text="@string/ui_show_positive_button_label" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

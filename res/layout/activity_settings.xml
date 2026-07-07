@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@color/colorPrimaryDark" android:paddingLeft="5.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:layout_width="42.0dp" android:layout_height="match_parent">
+                <ImageView android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@mipmap/ic_launcher" />
+            </LinearLayout>
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/detail_tv_title" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:text="@string/app_name" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <include layout="@layout/layout_settings" />
+</LinearLayout>

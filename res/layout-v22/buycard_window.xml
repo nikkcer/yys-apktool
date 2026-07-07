@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_floating_window" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/dragArea" android:background="@drawable/bg_header_gradient" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:paddingHorizontal="10.0dp">
+        <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/buycard" android:layout_weight="1.0" />
+        <ImageView android:id="@id/closeButton" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_close" android:tint="@color/white" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/contentArea" android:background="@color/white" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp">
+            <EditText android:textSize="14.0sp" android:id="@id/cardInputEditText" android:background="@drawable/bg_edittext" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="40.0dp" android:hint="@string/buyhint" android:maxLines="1" android:layout_weight="1.0" android:inputType="text" />
+            <Button android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/pasteButton" android:background="@drawable/bg_button_primary" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="粘贴" android:textAllCaps="false" android:layout_marginStart="8.0dp" android:paddingHorizontal="12.0dp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:weightSum="2.0">
+            <Button android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/cancel" android:background="@drawable/bg_button_danger_selector" android:layout_width="0.0dp" android:layout_height="36.0dp" android:text="@string/cancel" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginStart="4.0dp" android:layout_marginEnd="4.0dp" />
+            <Button android:textSize="13.0sp" android:textColor="@color/white" android:id="@id/ok" android:background="@drawable/bg_button_primary_selector" android:layout_width="0.0dp" android:layout_height="36.0dp" android:text="@string/buyok" android:layout_weight="1.0" android:textAllCaps="false" android:layout_marginEnd="4.0dp" />
+        </LinearLayout>
+        <RelativeLayout android:background="@drawable/bg_status" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="@color/gray" android:id="@id/statusTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dp" android:text="" />
+            <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="32.0dp" android:layout_height="32.0dp" android:indeterminate="true" android:layout_below="@id/statusTitle" android:layout_centerHorizontal="true" android:indeterminateTint="@color/colorPrimary" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/blue" android:gravity="left" android:id="@id/cardInfoTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:layout_below="@id/statusTitle" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

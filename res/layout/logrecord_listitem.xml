@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@android:color/holo_green_dark" android:id="@id/recordFilename" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="log.txt" />
+    <LinearLayout android:orientation="horizontal" android:paddingBottom="2.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/holo_green_dark" android:gravity="left" android:layout_gravity="left" android:id="@id/recordFileLastModified" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="24-Jun-2016" android:layout_weight="0.75" />
+        <TextView android:textSize="12.0sp" android:textColor="@android:color/holo_green_dark" android:gravity="right" android:layout_gravity="right" android:id="@id/recordFileSize" android:paddingRight="2.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="20KB" android:layout_weight="0.25" />
+    </LinearLayout>
+</LinearLayout>

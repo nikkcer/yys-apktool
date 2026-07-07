@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="horizontal" android:background="@color/colorPrimaryDark" android:paddingLeft="5.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:layout_width="42.0dp" android:layout_height="match_parent">
+                <ImageView android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@mipmap/ic_launcher" />
+            </LinearLayout>
+            <TextView android:textSize="20.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/detail_tv_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:text="@string/log_list" android:singleLine="true" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="5.0dp" android:layout_alignParentRight="true">
+            <Spinner android:textColor="@color/white" android:id="@id/sort_spinner" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="5.0dp" android:spinnerMode="dropdown" />
+            <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/delall" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/tv_delall" />
+        </LinearLayout>
+    </RelativeLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@id/listdir" android:layout_width="match_parent" android:layout_height="match_parent" android:cacheColorHint="@android:color/transparent" android:divider="#eeeeee" android:dividerHeight="1.0dp" />
+        <include android:id="@id/empty_page" layout="@layout/empty_list_layout" />
+    </FrameLayout>
+</LinearLayout>
